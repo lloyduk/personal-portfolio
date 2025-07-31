@@ -3997,26 +3997,5 @@ input, select, textarea {
   gap: 1rem;
   margin-bottom: 2rem;
 }
-.skills-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
-	margin-left: 5rem;
-}
 
-.skills-tags .tag {
-  background-color: #f0f0f0;
-  color: #333;
-  font-size: 0.9rem;
-  padding: 0.4rem 0.75rem;
-  border-radius: 20px;
-  border: 1px solid #ddd;
-  transition: all 0.3s ease;
-}
 
-.skills-tags .tag:hover {
-  background-color: #333;
-  color: #fff;
-  cursor: default;
-}
