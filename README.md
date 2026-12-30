@@ -1,10 +1,3 @@
-Welcome to my personal portfolio website! This site showcases my skills, projects, and contact information, designed to create a strong online presence and connect with recruiters and collaborators. I have developed this using HTML, SCSS, CSS and Javascript. Some key features include:
+# personal-portfolio
 
-Responsive design for desktop and mobile
-Smooth scrolling navigation
-Projects section highlighting key work with direct links
-Contact section with email and linkedin
-Downloadable resume button for easy access to my Resume
-Clean, modern UI with subtle animations and hover effects
-You can visit the live site here:
-https://lloyduk.github.io/personal-portfolio/
+My portfolio has moved to <https://lloyduk.github.io/>. The pages here redirect to it.
